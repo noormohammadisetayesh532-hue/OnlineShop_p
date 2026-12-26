@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "name": "Sunscreen Centella SPF50",
+        "price": 3300000,
+        "quantity": 11
+    },
+    {
+        "id": 2,
+        "name": "Beauty of Joseon Eye Serum",
+        "price": 3000000,
+        "quantity": 8
+    },
+    {
+        "id": 3,
+        "name": "Anua Heartleaf Toner",
+        "price": 5000000,
+        "quantity": 4
+    }
+    ,
+    {
+        "id": 4,
+        "name": "COSRX Eye Patches",
+        "price": 4500000,
+        "quantity": 4
+    }
+    ,
+    {
+        "id": 5,
+        "name": "Anua Cleansing Oil",
+        "price": 3500000,
+        "quantity": 22
+    },
+    {
+        "id": 6,
+        "name": "CeraVe Night Cream",
+        "price": 3500000,
+        "quantity": 25
+    },
+    {
+        "id": 7,
+        "name": "CeraVe Foaming Cleanser",
+        "price": 5000000,
+        "quantity": 4
+    },
+    {
+        "id": 8,
+        "name": "Laneige Lip Balm",
+        "price": 4500000,
+        "quantity": 2
+    },
+    {
+        "id": 9,
+        "name": "Garnier Micellar Water",
+        "price": 2500000,
+        "quantity": 31
+    }
+    ,
+    {
+        "id": 10,
+        "name": "Avène Thermal Spring Water",
+        "price": 1500000,
+        "quantity": 13
+    },
+    {
+        "id": 11,
+        "name": "Anua Rice 70 Glow Milky Toner",
+        "price": 4125000,
+        "quantity": 6
+    }
+    ,
+    {
+        "id": 12,
+        "name": "Jumiso Niacinamide 10% Serum",
+        "price": 3590000,
+        "quantity": 45
+    }
+    ,
+    {
+        "id": 13,
+        "name": "Dr. Althea Aqua Marine Watery Cream",
+        "price": 3500000,
+        "quantity": 16
+    }
+
+]
